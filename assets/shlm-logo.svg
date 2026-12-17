@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 923.01 988.97">
+  <!-- Generator: Adobe Illustrator 30.6.0, SVG Export Plug-In . SVG Version: 2.1.4 Build 109)  -->
+  <defs>
+    <style>
+      .st0 {
+        font-family: Didot-Bold, Didot;
+        font-weight: 700;
+      }
+
+      .st0, .st1, .st2 {
+        isolation: isolate;
+      }
+
+      .st0, .st2 {
+        fill: #fff;
+        font-size: 475.06px;
+      }
+
+      .st2 {
+        font-family: Didot, Didot;
+      }
+
+      .st3 {
+        fill: #06007f;
+      }
+    </style>
+  </defs>
+  <rect class="st3" width="923.01" height="955.87"/>
+  <g>
+    <g class="st1">
+      <g class="st1">
+        <text class="st0" transform="translate(107.51 427.71)"><tspan x="0" y="0">SH</tspan></text>
+      </g>
+    </g>
+    <g class="st1">
+      <g class="st1">
+        <text class="st2" transform="translate(94.52 846.93)"><tspan x="0" y="0">LM</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
